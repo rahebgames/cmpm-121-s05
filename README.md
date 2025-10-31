@@ -15,4 +15,4 @@ Refactor: moved to a function that is called inline, and removed newly irrelevan
 Code smell: duplicate code, the code to update the page on click is repeated 3 times\
 Refactor: moved to a function
 
-Change that I'm not sure is a code smell: changed innerHTML to textCOntent in updatePage
+Change that I'm not sure is a code smell: changed innerHTML to textContent in updatePage
